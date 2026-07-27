@@ -32,4 +32,4 @@ Before submitting a pull request:
 - Keep examples clear and reproducible.
 - Run the available tests when code examples are changed.
 - Explain the purpose of the change in the pull request description.
-I weell
+I weell do
