@@ -22,3 +22,13 @@ python -m pytest
 python -m ruff check .
 ```
 
+## Documentation contributions
+
+Documentation improvements are welcome.
+
+Before submitting a pull request:
+
+- Check that setup commands are accurate.
+- Keep examples clear and reproducible.
+- Run the available tests when code examples are changed.
+- Explain the purpose of the change in the pull request description.
